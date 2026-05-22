@@ -14,7 +14,8 @@ Built with Go • Google Maps 3D • OpenStreetMap • ASN Intelligence
 [📡 API](API-Reference) •
 [🚀 Deployment](Deployment) •
 [🔐 Security](Security) •
-[🛰️ OpenStreetMap](OpenStreetMap)
+[🛰️ OpenStreetMap](OpenStreetMap) •
+[📌 Architecture](Architecture)
 
 <br><br>
 
